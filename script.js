@@ -20,7 +20,6 @@
   const loginView = document.querySelector("#loginView");
   const dashboardView = document.querySelector("#dashboardView");
   const signedInEmail = document.querySelector("#signedInEmail");
-  const avatar = document.querySelector("#avatar");
 
   function setError(input, element, message) {
     element.textContent = message;
@@ -77,7 +76,6 @@
 
   function showDashboard(email) {
     signedInEmail.textContent = email;
-    avatar.textContent = email.charAt(0).toUpperCase();
     loginView.classList.add("is-hidden");
     dashboardView.classList.remove("is-hidden");
   }
