@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Nova</title><link rel="stylesheet" href="style.css">
+  <script src="auth.js" defer></script>
+</head>
+<body class="dashboard-page">
+  <header class="topbar"><a class="dash-brand" href="dashboard.html"><span class="brand-mini">N</span> Nova</a><button id="logoutBtn" class="logout-btn" type="button">Log out ↗</button></header>
+  <main class="dashboard-main">
+    <section class="welcome-card">
+      <div><p class="eyebrow">YOUR WORKSPACE</p><h1>Welcome, <span id="userName">there</span>!</h1><p class="subtext">You are successfully signed in. This is your dashboard.</p></div>
+      <div class="avatar" id="userAvatar">N</div>
+    </section>
+    <section class="dashboard-grid">
+      <article class="dash-tile"><div class="tile-icon">✓</div><h2>You're logged in</h2><p>Your account is active in this browser session.</p></article>
+      <article class="dash-tile"><div class="tile-icon">✦</div><h2>Account details</h2><p id="userEmail">Your registered email will appear here.</p></article>
+    </section>
+  </main>
+  <footer class="dash-footer">Nova · Demo dashboard</footer>
+</body></html>

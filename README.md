@@ -1,32 +1,18 @@
-# Login System
+# Nova Login & Registration Demo
 
-A responsive login screen and welcome dashboard built with plain HTML, CSS, and JavaScript.
-
-## Features
-
-- Email format validation while typing and when submitting
-- Password strength indicator
-- Show/hide password control
-- Remember Me session persistence
-- Inline validation and login feedback
-- Dashboard view with logout
-- Responsive blue glass-style layout
-
-## Demo login
-
-- Email: `demo@example.com`
-- Password: `Password123!`
+A responsive multi-page login system built with HTML, CSS and vanilla JavaScript.
 
 ## Files
+- `index.html` — sign-in page
+- `register.html` — new account registration
+- `dashboard.html` — protected dashboard
+- `style.css` — shared styling
+- `auth.js` — registration, login, session and logout logic
 
-- `index.html` — page structure and form
-- `style.css` — layout, colours, effects, and responsive styles
-- `script.js` — validation, demo authentication, password strength, and session handling
+## Publish on GitHub Pages
+Upload all five files to the root of your existing `login-system` repository, replacing the old `index.html`, `style.css` and `script.js`. Add `register.html`, `dashboard.html` and `auth.js`. The old `script.js` is no longer used.
 
-## Run locally
+In GitHub, open **Settings → Pages** and ensure deployment is from the `main` branch and `/ (root)`.
 
-Keep all four project files in the same folder, then open `index.html` in a modern browser. No installation or local server is required.
-
-## Note about authentication
-
-This is a front-end demonstration. The demo credentials are stored in `script.js`, so this is not secure authentication for a real account or production website. A real login system needs a server-side authentication service and securely stored password hashes. The social sign-in, registration, and password recovery links are visual demo interactions only.
+## Important
+This is a front-end learning/demo project. Accounts are stored in the visitor's browser using localStorage, and password hashes are derived with Web Crypto. Accounts do not sync across devices or browsers, and clearing browser data removes them. For real users, use a secure backend authentication service.
