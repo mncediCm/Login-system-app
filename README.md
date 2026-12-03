@@ -16,3 +16,5 @@ In GitHub, open **Settings → Pages** and ensure deployment is from the `main` 
 
 ## Important
 This is a front-end learning/demo project. Accounts are stored in the visitor's browser using localStorage, and password hashes are derived with Web Crypto. Accounts do not sync across devices or browsers, and clearing browser data removes them. For real users, use a secure backend authentication service.
+
+Updated login system - December 2026
